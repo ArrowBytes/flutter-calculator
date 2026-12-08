@@ -1,16 +1,34 @@
-# flutter_calculator
+# 🧮 Flutter Calculator
 
-A new Flutter project.
+A clean, dark-themed calculator app built with **Flutter**, featuring animated buttons and full expression evaluation.
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Standard operations: `+`, `−`, `×`, `÷`, percentage and sign toggle (`+/-`)
+- `C` to clear and `DEL` to delete the last character
+- Evaluates the whole expression with correct operator precedence using the [`math_expressions`](https://pub.dev/packages/math_expressions) parser
+- Shows `Error` instead of crashing on invalid input
+- Custom `AnimatedButton` widget with a press-scale animation, and a fading result display
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## What I practised
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Managing UI state with `StatefulWidget` and `setState`
+- Building reusable widgets and explicit animations with `AnimationController` and `AnimatedBuilder`
+- Laying out a responsive button grid with `GridView`
+- Using a third-party package from pub.dev
+
+## Run it
+
+Requires the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+
+```bash
+git clone https://github.com/ArrowBytes/flutter_calculator.git
+cd flutter_calculator
+flutter pub get
+flutter run
+```
+
+Runs on Android, iOS, web and desktop.
