@@ -1,34 +1,57 @@
-# 🧮 Flutter Calculator
+# Flutter Calculator
 
-A clean, dark-themed calculator app built with **Flutter**, featuring animated buttons and full expression evaluation.
+**A dark-themed calculator with animated buttons and full expression evaluation.**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart_3-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Material 3](https://img.shields.io/badge/Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white)
+
+---
+
+## Overview
+
+A calculator built to practise state management, custom widgets and explicit animations in Flutter. Whole expressions are parsed and evaluated with correct operator precedence.
 
 ## Features
 
-- Standard operations: `+`, `−`, `×`, `÷`, percentage and sign toggle (`+/-`)
-- `C` to clear and `DEL` to delete the last character
-- Evaluates the whole expression with correct operator precedence using the [`math_expressions`](https://pub.dev/packages/math_expressions) parser
-- Shows `Error` instead of crashing on invalid input
-- Custom `AnimatedButton` widget with a press-scale animation, and a fading result display
+- **Operations:** `+`, `−`, `×`, `÷`, percentage and sign toggle (`+/-`).
+- **Editing:** `C` clears, `DEL` removes the last character.
+- **Evaluation:** expressions parsed with [`math_expressions`](https://pub.dev/packages/math_expressions); invalid input shows `Error` instead of crashing.
+- **Animation:** custom `AnimatedButton` with press-scale feedback, and a fading, scaling result display.
 
-## What I practised
+## Tech stack
 
-- Managing UI state with `StatefulWidget` and `setState`
-- Building reusable widgets and explicit animations with `AnimationController` and `AnimatedBuilder`
-- Laying out a responsive button grid with `GridView`
-- Using a third-party package from pub.dev
+| Layer | Technology |
+|---|---|
+| UI | Flutter, Material 3 |
+| State | `StatefulWidget`, `setState` |
+| Animation | `AnimationController`, `ScaleTransition`, `AnimatedOpacity` |
+| Parsing | `math_expressions` |
 
-## Run it
+## Getting started
 
-Requires the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+### Prerequisites
+
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) with Dart 3.8+
+
+### Installation
 
 ```bash
-git clone https://github.com/ArrowBytes/flutter_calculator.git
-cd flutter_calculator
+git clone https://github.com/ArrowBytes/flutter-calculator.git
+cd flutter-calculator
 flutter pub get
 flutter run
 ```
 
 Runs on Android, iOS, web and desktop.
+
+## Project structure
+
+```
+lib/main.dart          the whole app
+test/widget_test.dart  widget test scaffold
+```
+
+---
+
+<sub>Built by <a href="https://github.com/ArrowBytes">Pramath Ram</a> · <a href="https://linkedin.com/in/pramathram">LinkedIn</a> · <a href="mailto:rampramath@gmail.com">Email</a></sub>
